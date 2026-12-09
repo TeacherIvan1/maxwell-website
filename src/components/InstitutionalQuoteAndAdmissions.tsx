@@ -121,7 +121,7 @@ export const InstitutionalQuoteAndAdmissions: React.FC = () => {
         : `Preinscripción / Postulación 2027 (${preKind})`;
 
     const lines = [
-      'FORMULARIO DE ADMISIONES GESTIÓN 2027 — COLEGIO JOHN C. MAXWELL',
+      'FORMULARIO DE ADMISIONES GESTIÓN 2027: COLEGIO JOHN C. MAXWELL',
       'Unidad Educativa Colegio John C. Maxwell · "Formando Líderes Para El Futuro"',
       'Modalidad de Atención: Nivel Primario y Nivel Secundario · Turno Tarde',
       '',
@@ -207,9 +207,9 @@ export const InstitutionalQuoteAndAdmissions: React.FC = () => {
 
             <div className="mt-6 pt-8 pb-8 border-y border-[#162644]/20">
               <blockquote className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.14] text-[#162644]">
-                “Formamos estudiantes que{' '}
-                <span className="italic text-[#8C1D2F]">lideran su vida</span> con ética,
-                voz propia y visión de futuro para transformar Sucre.”
+                "Formamos estudiantes que{' '}
+                <span className="italic text-[#8C1D2F]">asumen responsabilidades</span> con criterio
+                ético, voz propia y base académica en Sucre."
               </blockquote>
               <p className="mt-5 font-heading text-xs font-bold uppercase tracking-[0.18em] text-[#9A6810]">
                 Colegio John C. Maxwell · Primaria y Secundaria · Turno Tarde
@@ -451,7 +451,7 @@ export const InstitutionalQuoteAndAdmissions: React.FC = () => {
                   Formulario Gestión 2027
                 </h3>
                 <p className="mt-1 font-serif italic text-sm text-[#9A6810]">
-                  “Formando Líderes Para El Futuro” · Primaria y Secundaria (Turno Tarde)
+                  "Formando Líderes Para El Futuro" · Primaria y Secundaria (Turno Tarde)
                 </p>
               </div>
               <img

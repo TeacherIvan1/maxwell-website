@@ -138,11 +138,11 @@ export const Footer: React.FC = () => {
             <div className="sm:col-span-2 lg:col-span-4 space-y-4">
               <img
                 src="/images/maxwell-logo-negative.svg"
-                alt="Colegio John C. Maxwell — Escudo oficial en negativo"
+                alt="Colegio John C. Maxwell, escudo oficial en negativo"
                 className="h-16 w-auto object-contain"
               />
               <p className="text-xs sm:text-[13px] text-[#FAF8F5]/85 leading-relaxed max-w-sm">
-                <strong>{INSTITUTION_INFO.legalName}</strong> · “{INSTITUTION_INFO.motto}”.
+                <strong>{INSTITUTION_INFO.legalName}</strong> · "{INSTITUTION_INFO.motto}".
                 Primera institución educativa de Sucre que forma líderes en{' '}
                 <strong>Nivel Primario</strong> y <strong>Nivel Secundario</strong> en{' '}
                 <strong>Turno Tarde</strong>.

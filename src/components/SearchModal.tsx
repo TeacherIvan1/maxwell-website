@@ -40,7 +40,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     () => [
       {
         id: 'search-admisiones',
-        title: 'Formulario Gestión 2027 — Primaria y Secundaria (Turno Tarde)',
+        title: 'Formulario Gestión 2027: Primaria y Secundaria (Turno Tarde)',
         category: 'Admisiones 2027',
         snippet:
           'Preinscripción para estudiantes nuevos o traslado y confirmación de continuidad 2027 vía WhatsApp +591 75755339.',
@@ -76,7 +76,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
       },
       {
         id: 'search-whatsapp',
-        title: `WhatsApp Oficial — ${INSTITUTION_INFO.phone}`,
+        title: `WhatsApp Oficial (${INSTITUTION_INFO.phone})`,
         category: 'Contacto Directo',
         snippet: `${INSTITUTION_INFO.address} · ${INSTITUTION_INFO.email}`,
         action: 'whatsapp',
@@ -169,7 +169,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             <div className="max-h-[62vh] overflow-y-auto divide-y divide-[#E2DDD5]">
               {results.length === 0 ? (
                 <div className="p-8 text-center text-sm text-[#4A5160]">
-                  No encontramos resultados para <strong>“{query}”</strong>. Prueba con{' '}
+                  No encontramos resultados para <strong>"{query}"</strong>. Prueba con{' '}
                   <em>Primaria</em>, <em>Secundaria</em>, <em>Oratoria</em>, <em>AYNI</em> o{' '}
                   <em>2027</em>.
                 </div>

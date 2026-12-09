@@ -33,11 +33,11 @@ export const RadialIndicatorsSection: React.FC<RadialIndicatorsSectionProps> = (
             [03] · ENFOQUE INSTITUCIONAL
           </span>
           <h2 className="mt-3 font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.12] text-[#162644]">
-            Cuatro pilares medibles en la vida diaria escolar
+            Cuatro áreas de trabajo escolar
           </h2>
           <p className="mt-4 text-sm sm:text-base text-[#4A5160] leading-relaxed">
-            Selecciona cada indicador radial para explorar cómo organizamos nuestra jornada
-            exclusiva de Turno Tarde en Primaria, Secundaria y Neurooratoria.
+            Selecciona cada indicador para revisar cómo organizamos el Turno Tarde en Primaria,
+            Secundaria y Neurooratoria.
           </p>
         </div>
 

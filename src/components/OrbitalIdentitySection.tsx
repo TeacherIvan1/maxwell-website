@@ -108,12 +108,12 @@ export const OrbitalIdentitySection: React.FC = () => {
               [02] · IDENTIDAD Y PILARES
             </span>
             <h2 className="mt-4 font-serif italic text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.15] text-[#162644]">
-              ¿Qué significa formar líderes hoy?
+              Cómo formamos a nuestros estudiantes
             </h2>
             <p className="mt-4 text-sm sm:text-[15px] text-[#4A5160] leading-relaxed">
-              En el Colegio John C. Maxwell significa unir rigor académico, valores éticos y
-              neurooratoria en Primaria y Secundaria, Turno Tarde, para que cada estudiante
-              descubra su voz y transforme su comunidad en Sucre.
+              En el Colegio John C. Maxwell unimos exigencia académica, ética y neurooratoria en
+              Primaria y Secundaria (Turno Tarde) para que cada estudiante participe con seguridad
+              en Sucre.
             </p>
           </motion.div>
         </div>
@@ -165,7 +165,7 @@ export const OrbitalIdentitySection: React.FC = () => {
               </h3>
               <div className="mt-4 w-12 h-0.5 bg-[#D99B26]" aria-hidden="true" />
               <p className="mt-5 text-[15px] sm:text-base text-[#FAF8F5]/90 leading-[1.75] font-serif italic">
-                “{MISSION_VISION.vision}”
+                "{MISSION_VISION.vision}"
               </p>
             </div>
             <p className="mt-6 font-heading text-[10px] font-bold uppercase tracking-[0.16em] text-[#D99B26]">
@@ -186,8 +186,7 @@ export const OrbitalIdentitySection: React.FC = () => {
               </h3>
             </div>
             <p className="text-xs sm:text-sm text-[#4A5160] max-w-md">
-              Inspirados en los principios de John C. Maxwell para guiar cada aula de Primaria y
-              Secundaria.
+              Principios de John C. Maxwell aplicados en cada aula de Primaria y Secundaria.
             </p>
           </div>
 

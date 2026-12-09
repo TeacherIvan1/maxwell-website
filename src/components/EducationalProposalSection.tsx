@@ -27,13 +27,13 @@ export const EducationalProposalSection: React.FC<EducationalProposalSectionProp
             [04] · PROPUESTA EDUCATIVA · TURNO TARDE
           </span>
           <h2 className="mt-3 font-serif text-3xl sm:text-4xl lg:text-[48px] font-bold leading-[1.1] text-[#162644]">
-            Dos niveles dedicados.{' '}
-            <span className="italic text-[#8C1D2F]">Una formación trascendente.</span>
+            Nivel Primario y Nivel Secundario{' '}
+            <span className="italic text-[#8C1D2F]">en Turno Tarde.</span>
           </h2>
           <p className="mt-4 text-sm sm:text-base text-[#4A5160] leading-relaxed">
             Atendemos exclusivamente <strong>Nivel Primario (1° a 6°)</strong> y{' '}
-            <strong>Nivel Secundario (1° a 6°)</strong> en <strong>Turno Tarde</strong>,
-            acompañando el crecimiento académico y de liderazgo de cada estudiante en Sucre.
+            <strong>Nivel Secundario (1° a 6°)</strong> en <strong>Turno Tarde</strong>, con
+            seguimiento académico cercano en Sucre.
           </p>
         </div>
 
@@ -172,7 +172,7 @@ export const EducationalProposalSection: React.FC<EducationalProposalSectionProp
                 VIDA FORMATIVA · PRIMARIA Y SECUNDARIA
               </span>
               <h3 className="mt-1.5 font-serif text-2xl sm:text-3xl font-bold text-[#162644]">
-                Programas Insignia que viven en acción
+                Programas formativos del colegio
               </h3>
             </div>
             <button

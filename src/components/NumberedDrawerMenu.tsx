@@ -96,7 +96,7 @@ export const NumberedDrawerMenu: React.FC<NumberedDrawerMenuProps> = ({
               </button>
             </div>
 
-            {/* Numbered Chapters 01–06 */}
+            {/* Numbered Chapters 01 to 06 */}
             <nav aria-label="Secciones principales" className="px-6 sm:px-8 py-6 flex-1">
               <ul className="divide-y divide-[#E2DDD5]">
                 {CHAPTERS.map((ch) => {

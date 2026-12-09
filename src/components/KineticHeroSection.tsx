@@ -206,7 +206,7 @@ export const KineticHeroSection: React.FC<KineticHeroSectionProps> = ({
                     COLEGIO JOHN C. MAXWELL · SUCRE, BOLIVIA
                   </span>
                   <p className="mt-1.5 font-serif text-2xl font-bold text-white">
-                    Comunidad educativa viva en Primaria y Secundaria — Turno Tarde
+                    Estudiantes de Primaria y Secundaria en Turno Tarde
                   </p>
                 </div>
               </div>

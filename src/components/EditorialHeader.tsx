@@ -24,7 +24,7 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
         {/* Left: Official Colegio John C. Maxwell Logo */}
         <a
           href="#inicio"
-          aria-label="Inicio — Colegio John C. Maxwell"
+          aria-label="Inicio de Colegio John C. Maxwell"
           className="flex items-center gap-2 sm:gap-3 shrink-0 group focus-visible:outline-none"
         >
           <img

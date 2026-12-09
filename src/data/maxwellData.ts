@@ -114,7 +114,7 @@ export const CHAPTERS: readonly ChapterItem[] = [
     number: '04',
     id: 'propuesta',
     title: 'Propuesta Educativa',
-    subtitle: 'Nivel Primario (1°–6°) y Nivel Secundario (1°–6°) · Turno Tarde',
+    subtitle: 'Nivel Primario (1° a 6°) y Nivel Secundario (1° a 6°) en Turno Tarde',
     shortLabel: 'Propuesta Educativa',
   },
   {
@@ -217,9 +217,9 @@ export const ORBITAL_IDENTITY_PHOTOS: readonly PhotoRef[] = [
 
 export const MISSION_VISION = {
   mission:
-    'Formar estudiantes íntegros y comprometidos con la sociedad, fomentando habilidades de liderazgo positivo basado en valores éticos y responsabilidad social, mediante una educación innovadora y personalizada que impulse su potencial académico y humano.',
+    'Formar estudiantes responsables con valores éticos, liderazgo positivo y base académica sólida, mediante una enseñanza cercana y práctica en Primaria y Secundaria.',
   vision:
-    'Ser una institución educativa de referencia nacional e internacional, reconocida por la formación de líderes transformadores que impulsen un cambio positivo en la sociedad.',
+    'Consolidarnos como un colegio de referencia en Sucre y Bolivia por la preparación académica y humana de nuestros estudiantes.',
 } as const;
 
 export const INSTITUTIONAL_PILLARS: readonly PillarItem[] = [
@@ -227,27 +227,27 @@ export const INSTITUTIONAL_PILLARS: readonly PillarItem[] = [
     id: 'formacion-integral',
     number: '01',
     title: 'Formación Integral',
-    subtitle: 'Mente, carácter y expresión',
+    subtitle: 'Estudio, carácter y expresión',
     description:
-      'Desarrollamos habilidades académicas, emocionales, expresivas y sociales para la vida, cultivando equilibrio y propósito en cada etapa escolar.',
+      'Trabajamos habilidades académicas, emocionales y de expresión oral a lo largo de la vida escolar.',
     accent: 'crimson',
   },
   {
     id: 'liderazgo-valores',
     number: '02',
     title: 'Liderazgo con Valores',
-    subtitle: 'Ética, servicio y criterio',
+    subtitle: 'Ética y servicio',
     description:
-      'Inspiramos a nuestros estudiantes a ser líderes con criterio ético, responsabilidad social, disciplina y compromiso comunitario en Sucre.',
+      'Fomentamos el criterio ético, la disciplina diaria y el compromiso con la comunidad de Sucre.',
     accent: 'navy',
   },
   {
     id: 'excelencia-academica',
     number: '03',
     title: 'Excelencia Académica',
-    subtitle: 'Rigor con acompañamiento',
+    subtitle: 'Rigor con guía docente',
     description:
-      'Currículo exigente con metodologías innovadoras, neurooratoria, investigación científica y profesores guías en capacitación constante.',
+      'Plan de estudios exigente con neurooratoria, prácticas científicas y profesores guías capacitados.',
     accent: 'gold',
   },
 ] as const;
@@ -256,14 +256,14 @@ export const RADIAL_INDICATORS: readonly RadialIndicatorItem[] = [
   {
     id: 'ind-primaria',
     code: '01',
-    metric: '1°–6°',
+    metric: '1° a 6°',
     title: 'Nivel Primario',
     subtitle: 'Bases sólidas en Turno Tarde',
     description:
-      'Acompañamos de 1° a 6° de Primaria consolidando lectura, escritura, pensamiento lógico, ciencias y hábitos de liderazgo desde temprana edad.',
+      'De 1° a 6° de Primaria consolidamos lectura, escritura, matemática, ciencias y hábitos de estudio.',
     highlights: [
-      'Comprensión lectora y matemática activa',
-      'Convivencia diaria basada en respeto y empatía',
+      'Comprensión lectora y matemática práctica',
+      'Convivencia escolar basada en el respeto diario',
       'Seguimiento cercano por profesores guías',
     ],
     photo: {
@@ -277,15 +277,15 @@ export const RADIAL_INDICATORS: readonly RadialIndicatorItem[] = [
   {
     id: 'ind-secundaria',
     code: '02',
-    metric: '1°–6°',
+    metric: '1° a 6°',
     title: 'Nivel Secundario',
-    subtitle: 'Proyección universitaria y criterio',
+    subtitle: 'Preparación universitaria y criterio',
     description:
-      'De 1° a 6° de Secundaria potenciamos pensamiento analítico, investigación científica, expresión oral avanzada y orientación vocacional.',
+      'De 1° a 6° de Secundaria fortalecemos análisis crítico, prácticas científicas, expresión oral y orientación vocacional.',
     highlights: [
       'Liderazgo estudiantil y toma de decisiones',
-      'Rigor científico, tecnológico y humanístico',
-      'Preparación sólida para la educación superior',
+      'Rigor en ciencias, tecnología y humanidades',
+      'Preparación para el ingreso universitario',
     ],
     photo: {
       src: '/images/maxwell-2026/18-feria-ciencias-sec/18-feria-ciencias-sec-02.webp',
@@ -302,10 +302,10 @@ export const RADIAL_INDICATORS: readonly RadialIndicatorItem[] = [
     title: 'Turno Tarde Exclusivo',
     subtitle: 'Primaria y Secundaria · Jornada dedicada',
     description:
-      'Toda nuestra propuesta formativa funciona exclusivamente en Turno Tarde, optimizando la atención docente, el ritmo familiar y las actividades académicas.',
+      'Toda la actividad escolar funciona exclusivamente en Turno Tarde, lo que ordena el horario familiar y el trabajo en aula.',
     highlights: [
       'Atención exclusiva para Primaria y Secundaria',
-      'Sede patrimonial en Calle Arenales N° 210',
+      'Sede en Calle Arenales N° 210',
       'Clubes de oratoria, ciencias, teatro y servicio',
     ],
     photo: {
@@ -323,10 +323,10 @@ export const RADIAL_INDICATORS: readonly RadialIndicatorItem[] = [
     title: 'Liderazgo y Neurooratoria',
     subtitle: 'Primera institución en Sucre que forma líderes',
     description:
-      'Programa estructurado inspirado en los principios de John C. Maxwell que entrena seguridad escénica, comunicación persuasiva e inteligencia emocional.',
+      'Programa inspirado en John C. Maxwell que entrena seguridad al hablar en público, escucha activa y manejo emocional.',
     highlights: [
       'Club de Oratoria y debates intercolegiales',
-      'Gobierno Estudiantil con ejercicio democrático',
+      'Elección democrática de Gobierno Estudiantil',
       'Proyecto Social AYNI y servicio comunitario',
     ],
     photo: {
@@ -346,22 +346,22 @@ export const EDUCATIONAL_LEVELS: readonly EducationalLevelItem[] = [
     title: 'Nivel Primario',
     grades: '1° a 6° de Primaria · Turno Tarde',
     shift: 'Turno Tarde',
-    lead: 'Acompañamos a nuestros estudiantes en una etapa clave de descubrimiento, creando bases firmes en lectura, escritura, pensamiento lógico, ciencias y expresión oral en un entorno seguro y motivador.',
+    lead: 'En Primaria asentamos bases firmes en lectura, escritura, cálculo, ciencias y expresión oral dentro de un grupo cercano.',
     pillars: [
       {
         title: 'Base académica sólida',
         description:
-          'Fortalecemos comprensión lectora, producción escrita, matemática, ciencias e inglés mediante metodologías claras, activas y progresivas.',
+          'Trabajamos comprensión lectora, escritura, matemática, ciencias e inglés con clases ordenadas y prácticas progresivas.',
       },
       {
         title: 'Formación en valores',
         description:
-          'Promovemos respeto, disciplina, empatía y responsabilidad como parte viva de la convivencia escolar diaria.',
+          'Respeto, puntualidad, empatía y responsabilidad se practican todos los días dentro del aula.',
       },
       {
         title: 'Acompañamiento personalizado',
         description:
-          'Seguimiento cercano junto a profesores guías de cada grado para potenciar fortalezas y atender oportunamente cada necesidad.',
+          'Cada grado tiene un profesor guía que sigue de cerca el avance y las dudas de sus estudiantes.',
       },
     ],
     photos: [
@@ -388,22 +388,22 @@ export const EDUCATIONAL_LEVELS: readonly EducationalLevelItem[] = [
     title: 'Nivel Secundario',
     grades: '1° a 6° de Secundaria · Turno Tarde',
     shift: 'Turno Tarde',
-    lead: 'Consolidamos competencias académicas, pensamiento analítico, neurooratoria y madurez personal para formar jóvenes seguros que asumen retos y se proyectan con solidez hacia la universidad.',
+    lead: 'En Secundaria profundizamos la exigencia académica, la neurooratoria y el criterio personal para que cada estudiante llegue bien preparado a la universidad.',
     pillars: [
       {
         title: 'Liderazgo y toma de decisiones',
         description:
-          'Fomentamos iniciativa, comunicación efectiva, neurooratoria y conducción de equipos en proyectos reales y representación estudiantil.',
+          'Los estudiantes coordinan equipos de trabajo, practican neurooratoria y participan en su representación estudiantil.',
       },
       {
         title: 'Exigencia académica con acompañamiento',
         description:
-          'Preparamos a cada estudiante con alto nivel científico y humanístico sin perder la cercanía humana del docente guía.',
+          'Mantenemos nivel alto en ciencias y humanidades con seguimiento directo del profesor guía.',
       },
       {
         title: 'Visión de futuro',
         description:
-          'Orientación vocacional, visitas universitarias y articulación con carreras profesionales para construir un proyecto de vida claro.',
+          'Visitas a facultades universitarias y charlas vocacionales ayudan a definir la carrera profesional.',
       },
     ],
     photos: [
@@ -432,42 +432,42 @@ export const SIGNATURE_PROGRAMS: readonly SignatureProgramItem[] = [
     title: 'Liderazgo y Neurooratoria',
     category: 'Programa Insignia',
     description:
-      'Formación sistemática en seguridad escénica, comunicación persuasiva, escucha activa e inteligencia emocional.',
+      'Prácticas de seguridad escénica, comunicación clara, escucha activa y manejo emocional.',
   },
   {
     number: '02',
     title: 'Club de Oratoria',
     category: 'Expresión y Debate',
     description:
-      'Espacio permanente de discurso argumentativo, liderazgo comunicacional y encuentros intercolegiales en Sucre.',
+      'Sesiones semanales de discurso argumentativo y participación en debates intercolegiales de Sucre.',
   },
   {
     number: '03',
     title: 'Ferias de Ciencias Primaria y Secundaria',
     category: 'Investigación',
     description:
-      'Experimentación creativa, biología, matemática y divulgación científica liderada por ambos niveles.',
+      'Experimentos de biología, matemática y ciencias naturales presentados por ambos niveles.',
   },
   {
     number: '04',
     title: 'Innovación, Tecnología y Robótica',
     category: 'Futuro Digital',
     description:
-      'Talleres de electrónica, prototipos y participación en torneos distritales de innovación tecnológica.',
+      'Talleres de electrónica y prototipos con participación en campeonatos distritales.',
   },
   {
     number: '05',
     title: 'Teatro y Artes Escénicas Maxwell',
     category: 'Cultura y Arte',
     description:
-      'Puestas en escena como «Romeo y Julieta», danza folclórica y exposiciones de artes plásticas abiertas a las familias.',
+      'Obras como "Romeo y Julieta", danza folclórica y exposiciones de artes plásticas para las familias.',
   },
   {
     number: '06',
     title: 'Proyecto Social Institucional AYNI',
     category: 'Compromiso Social',
     description:
-      'Acciones solidarias comunitarias en Chuquisaca que traducen los valores éticos Maxwell en servicio real.',
+      'Visitas solidarias a comunidades de Chuquisaca donde los estudiantes colaboran directamente.',
   },
 ] as const;
 
@@ -488,9 +488,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Liderazgo Estudiantil',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Estudiantes ejercitan oratoria, voz propia y seguridad escénica en el atril oficial Maxwell.',
+      'Estudiantes practican oratoria, postura y seguridad escénica en el atril oficial Maxwell.',
     description:
-      'Sesiones y presentaciones del Club de Oratoria del Colegio John C. Maxwell donde nuestros estudiantes desarrollan dominio escénico, argumentación clara y expresión artística.',
+      'Reuniones y presentaciones del Club de Oratoria del Colegio John C. Maxwell donde los estudiantes practican dominio escénico y argumentación clara.',
     leadPhoto: {
       src: '/images/maxwell-2026/05-club-oratoria/05-club-oratoria-01.webp',
       alt: 'Estudiante exponiendo en el Club de Oratoria del Colegio John C. Maxwell',
@@ -522,9 +522,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Democracia Escolar',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Entrega de credenciales oficiales del Tribunal Electoral a nuestros representantes estudiantiles.',
+      'El Tribunal Electoral entregó credenciales oficiales a los representantes estudiantiles.',
     description:
-      'Acto protocolar de acreditación y posesión del Gobierno Estudiantil del Colegio John C. Maxwell con respaldo del Órgano Electoral Plurinacional.',
+      'Acto de acreditación y posesión del Gobierno Estudiantil del Colegio John C. Maxwell junto al Órgano Electoral Plurinacional.',
     leadPhoto: {
       src: '/images/maxwell-2026/12-gobierno-estudiantil/12-gobierno-estudiantil-02.webp',
       alt: 'Representante del Gobierno Estudiantil Maxwell mostrando su credencial oficial',
@@ -551,9 +551,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Comunicación y Medios',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Estudiantes de Secundaria compartieron su voz y experiencia educativa en cabina radial.',
+      'Estudiantes de Secundaria contaron su experiencia escolar en una entrevista radial en vivo.',
     description:
-      'Delegación estudiantil del Colegio John C. Maxwell visitando los estudios de Radio SOLANA en Sucre, aplicando sus competencias de comunicación y neurooratoria al aire.',
+      'Una delegación de Secundaria visitó los estudios de Radio SOLANA en Sucre y aplicó al aire sus prácticas de comunicación y neurooratoria.',
     leadPhoto: {
       src: '/images/maxwell-2026/08-radio-solana/08-radio-solana-01.webp',
       alt: 'Estudiantes del Colegio John C. Maxwell en los estudios de Radio SOLANA',
@@ -580,9 +580,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Campeonato Distrital',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Estudiantes Maxwell participaron en el Campeonato Distrital de Electricidad, Electrónica y Tecnología.',
+      'Equipos del colegio compitieron en el Campeonato Distrital de Electricidad, Electrónica y Tecnología.',
     description:
-      'Jóvenes innovadores del Colegio John C. Maxwell presentando prototipos electrónicos, circuitos y soluciones prácticas en competencia distrital.',
+      'Estudiantes del Colegio John C. Maxwell armaron y calibraron prototipos electrónicos y circuitos para la competencia distrital.',
     leadPhoto: {
       src: '/images/maxwell-2026/15-innovacion-tec/15-innovacion-tec-01.webp',
       alt: 'Estudiantes con certificados en campeonato de electricidad y electrónica',
@@ -614,9 +614,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Divulgación Científica',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Proyectos de Biología, Ciencias Sociales y experimentación liderados por Secundaria.',
+      'Cursos de Secundaria expusieron trabajos de Biología y Ciencias Sociales en el patio del colegio.',
     description:
-      'Exposición anual de proyectos científicos de Nivel Secundario en el patio patrimonial del Colegio John C. Maxwell, demostrando método científico y exposición clara.',
+      'Muestra anual de proyectos de Nivel Secundario en el patio de Calle Arenales N° 210 con experimentos y exposiciones abiertas al público.',
     leadPhoto: {
       src: '/images/maxwell-2026/18-feria-ciencias-sec/18-feria-ciencias-sec-02.webp',
       alt: 'Estudiantes de Secundaria presentando proyectos del Área de Biología',
@@ -648,9 +648,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Ciencia Creativa',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Estudiantes de Primaria exploran matemática, naturaleza y el cuidado del medio ambiente.',
+      'Estudiantes de Primaria presentaron experimentos de matemática y cuidado del medio ambiente.',
     description:
-      'Muestra científica creativa de 1° a 6° de Primaria en Turno Tarde, integrando razonamiento lógico matemático, ecología y expresión oral desde pequeños.',
+      'Muestra científica de 1° a 6° de Primaria en Turno Tarde con juegos de matemática, ecología y presentaciones orales.',
     leadPhoto: {
       src: '/images/maxwell-2026/19-feria-ciencias-pri/19-feria-ciencias-pri-02.webp',
       alt: 'Estudiantes de Primaria junto a sus docentes en la Feria de Ciencias Maxwell',
@@ -682,9 +682,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Orientación Vocacional',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Estudiantes de Secundaria conocieron laboratorios universitarios y procesos productivos reales.',
+      'Estudiantes de Secundaria recorrieron laboratorios universitarios y vieron procesos industriales reales.',
     description:
-      'Jornada de orientación vocacional e inmersión universitaria para Secundaria en laboratorios de la Carrera de Ingeniería en Industrias Alimentarias.',
+      'Visita de orientación vocacional para Secundaria a los laboratorios de la Carrera de Ingeniería en Industrias Alimentarias.',
     leadPhoto: {
       src: '/images/maxwell-2026/11-industrias-alim/11-industrias-alim-02.webp',
       alt: 'Estudiantes Maxwell observando práctica de laboratorio universitario',
@@ -706,14 +706,14 @@ export const EVENTS_2026: readonly Event2026Item[] = [
   {
     id: 'romeo-julieta',
     slug: '16-romeo-julieta',
-    title: '«Romeo y Julieta» · Teatro Maxwell',
+    title: '"Romeo y Julieta" · Teatro Maxwell',
     category: 'Arte y Teatro',
     eventType: 'Artes Escénicas',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Puesta en escena clásica protagonizada por estudiantes del Colegio John C. Maxwell.',
+      'Obra teatral clásica interpretada por estudiantes del Colegio John C. Maxwell.',
     description:
-      'Representación teatral de «Romeo y Julieta» a través del Teatro Maxwell, fortaleciendo expresión corporal, memorización literaria, dicción y trabajo en equipo.',
+      'Puesta en escena de "Romeo y Julieta" por el elenco de Teatro Maxwell, con trabajo en dicción, expresión corporal y montaje colectivo.',
     leadPhoto: {
       src: '/images/maxwell-2026/16-romeo-julieta/16-romeo-julieta-01.webp',
       alt: 'Escena principal de la obra teatral Romeo y Julieta del Colegio John C. Maxwell',
@@ -745,9 +745,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Cultura Viva',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Trajes típicos, tradición regional y exposición estudiantil de nuestras raíces bolivianas.',
+      'Trajes típicos, bailes regionales y exposiciones sobre las costumbres de Bolivia.',
     description:
-      'Celebración de la diversidad cultural de Bolivia con vestimentas tradicionales, reseñas históricas y participación entusiasta de Primaria y Secundaria.',
+      'Actividad cultural de Primaria y Secundaria con vestimentas tradicionales y reseñas históricas sobre las regiones del país.',
     leadPhoto: {
       src: '/images/maxwell-2026/02-feria-nativa/02-feria-nativa-01.webp',
       alt: 'Estudiantes con trajes típicos en el patio patrimonial durante la Feria Nativa',
@@ -779,9 +779,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Gala Estudiantil',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Noche y jornada de elegancia, protocolo y presencia escénica de la juventud Maxwell.',
+      'Jornada estudiantil de protocolo, discurso y pasarela en traje formal.',
     description:
-      'Certamen estudiantil de presentación en traje de gala donde los participantes demostraron porte, oratoria y valores de respeto comunitario.',
+      'Certamen escolar donde los representantes de cada curso demostraron desenvolvimiento escénico y oratoria.',
     leadPhoto: {
       src: '/images/maxwell-2026/13-traje-gala/13-traje-gala-01.webp',
       alt: 'Estudiantes galardonados en la presentación y elección en Traje de Gala 2026',
@@ -808,9 +808,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Tradición Escolar',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Integración estudiantil con temáticas deportivas, artísticas y presentación de talentos.',
+      'Encuentro estudiantil con números artísticos, deportes y elección de representantes.',
     description:
-      'Encuentro de confraternización y presentación creativa de candidatos a Rey y Reina Maxwell 2026 con participación de las familias.',
+      'Jornada de convivencia junto a las familias con presentaciones temáticas preparadas por los cursos.',
     leadPhoto: {
       src: '/images/maxwell-2026/14-rey-reina-2026/14-rey-reina-2026-01.webp',
       alt: 'Estudiantes presentando disciplinas y talentos en Rey y Reina Maxwell 2026',
@@ -837,9 +837,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Civismo Chuquisaqueño',
     dateLabel: 'Mayo 2026',
     excerpt:
-      'El estandarte del Colegio John C. Maxwell recorrió el centro histórico de Sucre con orgullo cívico.',
+      'El estandarte del Colegio John C. Maxwell recorrió el centro histórico de Sucre el 25 de Mayo.',
     description:
-      'Participación solemne de abanderados, escoltas, docentes y estudiantes de Primaria y Secundaria en homenaje al Primer Grito Libertario de América en Sucre.',
+      'Abanderados, escoltas, docentes y estudiantes de Primaria y Secundaria participaron en el desfile cívico de Sucre.',
     leadPhoto: {
       src: '/images/maxwell-2026/09-desfile-25-mayo/09-desfile-25-mayo-01.webp',
       alt: 'Estandarte y abanderados del Colegio John C. Maxwell en el Desfile 25 de Mayo',
@@ -871,9 +871,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Hito Institucional',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Celebración comunitaria del primer aniversario junto a autoridades, docentes y estudiantes.',
+      'Acto conmemorativo del primer aniversario junto a autoridades, docentes y estudiantes.',
     description:
-      'Acto conmemorativo del Primer Aniversario del Colegio John C. Maxwell en Sucre, celebrando el crecimiento de nuestra familia educativa en Primaria y Secundaria.',
+      'Celebración del Primer Aniversario del Colegio John C. Maxwell en Sucre con la presencia de Primaria y Secundaria.',
     leadPhoto: {
       src: '/images/maxwell-2026/07-1er-aniversario/07-1er-aniversario-01.webp',
       alt: 'Autoridades y plantel docente celebrando el 1er Aniversario Maxwell',
@@ -905,9 +905,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Proyección Social',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Jornada solidaria y encuentro cultural en la comunidad de Michkha Mayo junto a nuestros estudiantes.',
+      'Jornada solidaria y encuentro en la comunidad de Michkha Mayo junto a estudiantes del colegio.',
     description:
-      'El Proyecto Social AYNI traduce los valores de servicio, reciprocidad y liderazgo ético del Colegio John C. Maxwell en acompañamiento comunitario directo.',
+      'El Proyecto Social AYNI llevó donaciones y actividades culturales de servicio directo a la comunidad de Michkha Mayo.',
     leadPhoto: {
       src: '/images/maxwell-2026/17-proyecto-ayni/17-proyecto-ayni-01.webp',
       alt: 'Estudiantes Maxwell con el pasacalle del Proyecto Social AYNI en Michkha Mayo',
@@ -934,9 +934,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Celebración Estudiantil',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Alegría de Primaria, estandarte institucional y danzas tradicionales en nuestras calles.',
+      'Danzas tradicionales y recorrido de estudiantes de Primaria con el estandarte escolar.',
     description:
-      'Desfile escolar de confraternización y acto folclórico en el patio de nuestra sede en Calle Arenales N° 210.',
+      'Desfile escolar y acto folclórico realizado en el patio de nuestra sede en Calle Arenales N° 210.',
     leadPhoto: {
       src: '/images/maxwell-2026/06-desfile/06-desfile-01.webp',
       alt: 'Estudiantes de Primaria y docentes encabezando el desfile institucional',
@@ -968,9 +968,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Convivencia Primaria',
     dateLabel: 'Abril 2026',
     excerpt:
-      'Juegos, compartir fraterno y alegría para todos nuestros estudiantes de Primaria.',
+      'Juegos, convivencia y obsequios para los cursos de Nivel Primario.',
     description:
-      'Jornada especial dedicada a nuestros niños de 1° a 6° de Primaria en Turno Tarde, celebrando su creatividad, amistad y espíritu escolar.',
+      'Jornada recreativa para estudiantes de 1° a 6° de Primaria en Turno Tarde.',
     leadPhoto: {
       src: '/images/maxwell-2026/03-dia-del-nino/03-dia-del-nino-02.webp',
       alt: 'Estudiante de Primaria celebrando el Día del Niño en Colegio John C. Maxwell',
@@ -1002,9 +1002,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Reflexión y Valores',
     dateLabel: 'Marzo 2026',
     excerpt:
-      'Homenaje estudiantil al liderazgo femenino, respeto mutuo y equidad en nuestra comunidad.',
+      'Homenaje organizado por estudiantes para reconocer a mujeres docentes y madres.',
     description:
-      'Actividad conmemorativa liderada por estudiantes de Secundaria destacando el aporte de la mujer en la educación, la ciencia y el liderazgo social.',
+      'Actividad de Secundaria dedicada a reflexionar sobre el papel de la mujer en la educación, las ciencias y la vida comunitaria.',
     leadPhoto: {
       src: '/images/maxwell-2026/04-dia-mujer/04-dia-mujer-01.webp',
       alt: 'Estudiantes sosteniendo cartel conmemorativo del Día Internacional de la Mujer',
@@ -1031,9 +1031,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Reconocimiento Docente',
     dateLabel: 'Junio 2026',
     excerpt:
-      'Gratitud y reconocimientos oficiales a nuestros profesores guías de Primaria y Secundaria.',
+      'Entrega de reconocimientos a los profesores guías de Primaria y Secundaria.',
     description:
-      'Acto de reconocimiento a la vocación, entrega pedagógica y guía cercana de nuestro plantel docente en Sucre.',
+      'Acto escolar en Sucre para agradecer el trabajo diario del plantel docente.',
     leadPhoto: {
       src: '/images/maxwell-2026/10-dia-maestro/10-dia-maestro-01.webp',
       alt: 'Entrega de certificado de reconocimiento por el Día del Maestro en Maxwell',
@@ -1060,9 +1060,9 @@ export const EVENTS_2026: readonly Event2026Item[] = [
     eventType: 'Comunidad Maxwell',
     dateLabel: 'Gestión 2026',
     excerpt:
-      'Nuestros estudiantes de Primaria y Secundaria vistiendo con orgullo el uniforme oficial.',
+      'Retratos de estudiantes de Primaria y Secundaria con el uniforme del colegio.',
     description:
-      'Retratos reales de nuestros estudiantes de Turno Tarde en Primaria y Secundaria portando el escudo heráldico del Colegio John C. Maxwell.',
+      'Fotografías de estudiantes de Turno Tarde en Primaria y Secundaria con el uniforme y escudo del Colegio John C. Maxwell.',
     leadPhoto: {
       src: '/images/maxwell-2026/01-estudiantes/01-estudiantes-02.webp',
       alt: 'Estudiante del Colegio John C. Maxwell con uniforme oficial',
@@ -1100,7 +1100,7 @@ export const EVENTS_2026: readonly Event2026Item[] = [
 
 export const COURSE_OPTION_GROUPS_2027: readonly CourseOptionGroup[] = [
   {
-    groupLabel: 'Nivel Primario — Turno Tarde',
+    groupLabel: 'Nivel Primario (Turno Tarde)',
     options: [
       '1° de Primaria',
       '2° de Primaria',
@@ -1111,7 +1111,7 @@ export const COURSE_OPTION_GROUPS_2027: readonly CourseOptionGroup[] = [
     ],
   },
   {
-    groupLabel: 'Nivel Secundario — Turno Tarde',
+    groupLabel: 'Nivel Secundario (Turno Tarde)',
     options: [
       '1° de Secundaria',
       '2° de Secundaria',
@@ -1197,9 +1197,9 @@ export const ADMISSION_TRACKS_2027: readonly AdmissionTrack[] = [
       },
       {
         stepNumber: 3,
-        title: 'Entrevista y orientación académica',
+        title: 'Entrevista y adaptación al curso',
         description:
-          'Conversación cercana con Dirección Académica para acompañar una adaptación fluida al Turno Tarde y al programa de liderazgo.',
+          'Reunión con Dirección Académica para organizar la incorporación al Turno Tarde y a las prácticas de liderazgo.',
         icon: 'interview',
       },
       {
@@ -1240,12 +1240,12 @@ export const AUTHORITIES: readonly AuthorityItem[] = [
   {
     name: 'Juan José García Cruz',
     role: 'Director General',
-    bio: 'Líder institucional con visión estratégica, comprometido con la excelencia educativa y una trayectoria enfocada en la formación de estudiantes con valores, disciplina y propósito. Su dirección impulsa una cultura escolar basada en la mejora continua, la confianza y el liderazgo transformador.',
+    bio: 'Dirige la gestión institucional del colegio, orientando las normas de convivencia, los objetivos de liderazgo estudiantil y la relación con las familias.',
   },
   {
     name: 'Lynda Alejandra López',
     role: 'Directora Académica',
-    bio: 'Responsable de acompañar y fortalecer la calidad pedagógica del colegio, velando por una enseñanza rigurosa, actual y centrada en el desarrollo integral del estudiante. Su labor asegura coherencia académica, innovación metodológica y seguimiento cercano al proceso formativo.',
+    bio: 'Coordina los planes de estudio, el desempeño docente y el seguimiento académico de Primaria y Secundaria en el Turno Tarde.',
   },
 ] as const;
 

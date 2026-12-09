@@ -121,12 +121,12 @@ export const EventsCarousel2026Section: React.FC<EventsCarousel2026SectionProps>
               [05] · VIDA ESTUDIANTIL REAL · GESTIÓN 2026
             </span>
             <h2 className="mt-3 font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.1] text-white">
-              Eventos y logros que{' '}
-              <span className="italic text-[#D99B26]">forjan líderes</span>
+              Actividades y eventos{' '}
+              <span className="italic text-[#D99B26]">escolares 2026</span>
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[#FAF8F5]/80 leading-relaxed">
-              Explora nuestras fotografías reales de la Gestión 2026 en Sucre: oratoria, ferias
-              científicas de Primaria y Secundaria, teatro, tecnología y servicio social AYNI.
+              Fotografías reales de la Gestión 2026 en Sucre: oratoria, ferias científicas de
+              Primaria y Secundaria, teatro, tecnología y Proyecto Social AYNI.
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export const EventsCarousel2026Section: React.FC<EventsCarousel2026SectionProps>
           })}
         </div>
 
-        {/* Interactive Animated Stage (Zero Video — 100% Real 2026 Photography) */}
+        {/* Interactive Animated Stage (Zero Video, Real 2026 Photography) */}
         <div
           role="region"
           aria-roledescription="carrusel"
