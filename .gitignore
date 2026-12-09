@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+tmp-drive/
+
+# Reference animation videos (not used at runtime; root video-ref.mp4 is 111.67 MB > GitHub 100 MB limit)
+video-ref.mp4
+maxwell-ref/video-ref.mp4
+.DS_Store
+Thumbs.db

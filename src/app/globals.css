@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-open-sans: 'Open Sans', sans-serif;
+  --maxwell-crimson: #8C1D2F;
+  --maxwell-crimson-deep: #6E1523;
+  --maxwell-navy: #162644;
+  --maxwell-navy-deep: #0E192E;
+  --maxwell-gold: #D99B26;
+  --maxwell-gold-text: #9A6810;
+  --maxwell-gold-soft: #F7EBCE;
+  --maxwell-ivory: #FAF8F5;
+  --maxwell-slate: #2B303A;
+  --maxwell-muted: #4A5160;
+  --maxwell-line: #E2DDD5;
+  --white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--maxwell-ivory);
+  color: var(--maxwell-slate);
+  font-family: var(--font-open-sans), sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle warm editorial paper texture */
+.editorial-paper {
+  background-color: var(--maxwell-ivory);
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(217, 155, 38, 0.055), transparent 46%),
+    radial-gradient(circle at 84% 78%, rgba(140, 29, 47, 0.045), transparent 44%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(250, 248, 245, 0) 100%);
+}
+
+/* Editorial underline micro-interaction */
+.editorial-link {
+  position: relative;
+  display: inline-block;
+}
+.editorial-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Custom crisp focus rings */
+:focus-visible {
+  outline: 2px solid var(--maxwell-gold);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly for thumbnail strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
